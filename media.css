@@ -1,0 +1,159 @@
+@media screen and (min-width: 768px) {
+    .page{
+        margin-right: 50px;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-areas: 
+        "header header"
+        "cards cards"
+        "modern-activites summary"
+        "table table"
+        "invoices payment"
+        "income way-payment";
+    }
+    .cards{
+        display:grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+    }
+    .sidebar{
+        display: block;
+        z-index: 1000;
+        width: 70px;
+    
+    }
+    .sidebar span{
+        display: none;
+    }
+    .way-payment{
+        margin-bottom: 100px;
+    }
+    .income{
+        height: 900px;
+    }
+    
+}
+ 
+    @media screen and (min-width: 900px) {
+    .page{
+        margin-right: 50px;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-areas: 
+        "header header"
+        "cards cards"
+        "modern-activites summary"
+        "table table"
+        "invoices payment"
+        "income way-payment";
+    }
+    .cards{
+        display:grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+    }
+    .sidebar{
+        display: block;
+        z-index: 1000;
+        width: 80px;
+        padding: 10px;
+    }
+    .sidebar-header-info h2{
+        display: none;
+    }
+    .sidebar-item{
+        margin-bottom: 2px;
+    }
+    .item{
+        color: gray;
+    }
+    
+    .sidebar span{
+        display: none;
+    }
+    
+    .income{
+        height: 840px;
+        padding: 50px;
+    }
+    .header{
+        width: 100%;
+        display: grid;
+        grid-template-columns: auto auto 1fr auto ;
+        grid-template-areas: "brand active . header-contect";
+        align-items: center;
+  
+}
+.img-box{
+    grid-area:img-box ;
+}
+.header-contect{
+    grid-area: header-contect;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.active{
+    grid-area: active;
+    width: fit-content;
+    margin-right: 5px;
+}
+.brand{
+    display: flex;
+    flex-direction: column;
+    grid-area: brand;
+}
+
+
+    }
+
+
+@media screen and (min-width: 1400px) {
+
+    .page {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+    "header header header"
+    "cards cards cards"
+    "modern-activites table table"
+    "invoices table table"
+    "income summary way-payment"
+    "income payment way-payment"
+  "income payment way-payment";
+    }
+
+
+
+    .cards {
+        grid-area: cards;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+
+.headers{
+    width: 100%;
+}
+.sidebar{
+    display: block;
+ width: 260px;
+    height: 100vh;
+}
+.sidebar span{
+        display: block;
+    }
+     .sidebar-header-info h2{
+        display: block;
+    }
+       .sidebar-item{
+        margin-bottom: 28px;
+    }
+    .page{
+        margin-right: 250px;
+    }
+    .modern-activites{
+        margin-top: 0;    }
+    } 
+    
